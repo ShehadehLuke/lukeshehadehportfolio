@@ -3,25 +3,14 @@ import React from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import ProjectSlideContents from "./projectSlideContents";
 
-const projects = [
-    {
-        title: "Triplet",
-        description: "Triplet is a open source trip planning website built with Next.js, Tailwind CSS, and TypeScript. It uses HeroUI for several UI components, Supabase for the database, Clerk for authentication, and Vercel for deployment.",
-        link: "https://triplet-liart.vercel.app/"
-    },
-    {
-        title: "DocStart",
-        description: "DocStart is a documentation summary system built with Python, and the OpenAI API. It uses the OpenAI API to summarize documentation files. It can also crawl documentation websites and summarize the contents.",
-        link: "https://github.com/ShehadehLuke/DocStart"
-    },
-    {
-        title: "WhenIsItAiring",
-        description: "WhenIsItAiring is a website that allows you to search the date that an anime is airing its next episode. It's built with Next.js and the AniList API.",
-        link: "https://whenisitairing.vercel.app/"
-    }
-]
+interface Project {
+    title: string;
+    description: string;
+    link: string;
+    image?: string;
+}
 
-export default function ProjectCarousel() {
+export default function ProjectCarousel({ projects }: { projects: Project[] }) {
     const [emblaRef, emblaApi] = useEmblaCarousel({
         loop: true,
       });
