@@ -25,12 +25,12 @@ export default function Home() {
 
   return (
       <div className="flex flex-col items-center justify-center m-12">
-        <div className="flex flex-row items-end justify-center gap-12">
+        <div className="flex flex-col lg:flex-row lg:items-end items-center justify-center gap-12">
           <Image src="/Luke.JPG" alt="Profile" width={300} height={300} className="rounded-lg border-3 border-borders" />
           <div className="flex flex-col items-center justify-center">
-            <h1 className="text-4xl font-bold font-hand text-primary">Luke Reed Shehadeh</h1>
+            <h1 className="text-4xl font-bold font-hand text-primary-text w-full text-center">Luke Reed Shehadeh</h1>
             <p className="text-md font-semibold mb-6 text-primary-text">Founder, Developer, Creator</p>
-            <div className="bg-card-background border-borders rounded-lg p-6 w-3xl text-center gap-2">
+            <div className="bg-card-background border-borders rounded-lg p-6 w-full lg:w-3xl text-center gap-2">
               <h1 className="text-2xl font-semibold text-secondary-text">About Me</h1>
               <p className="text-secondary-text text-lg text-center tracking-wider">
                 I&apos;m a software engineer, drone pilot, founder, and writer. I have a passion for creation, 
@@ -46,9 +46,9 @@ export default function Home() {
         <div className="flex flex-col items-center justify-center">
           <h2 className="text-3xl font-semibold font-hand mt-8">Services</h2>
           <p className="text-primary-text text-lg text-center tracking-wider">I offer two services. Find the one you need below!</p>
-          <div className="flex flex-row gap-2 justify-evenly mt-6">
+          <div className="flex flex-col lg:flex-row gap-2 justify-evenly mt-6">
             {services.map((service) => (
-              <div key={service.title} className="flex flex-col items-center justify-evenly bg-card-background border-borders text-secondary-text rounded-lg p-6 w-1/3">
+              <div key={service.title} className="flex flex-col items-center justify-evenly bg-card-background border-borders text-secondary-text rounded-lg p-6 w-full lg:w-1/3">
                 <div className="flex flex-row items-center justify-center">
                   {service.icon}
                 </div>
