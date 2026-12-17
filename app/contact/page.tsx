@@ -22,6 +22,6 @@ export default function Contact() {
                     <Link href="https://www.fiverr.com/s/zWZW76d" className="m-4 text-secondary-accent hover:underline" target="_blank">Fiverr Profile Link</Link>
                 </div>
             </div>
-        </div>  
+        </div>
     );
 }
